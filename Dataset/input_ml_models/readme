@@ -1,1 +1,6 @@
+Input files:
+cell_line_features_df.pkl 
+fingerprints.pkl
+gdsc_df.pkl
 
+These files are used in the different machine learnign algorithms for comparison.
