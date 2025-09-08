@@ -1,1 +1,9 @@
-
+1. Run GDSC_preprocessing.ipynb code is executed in Google colab. Please chage the directory name as per your requirement. The raw files can be downloaded from the GDSC and Drugbank. They are
+    a. gdsc dataset (GDSC2_fitted_dose_response_27Oct23.xlsx)
+    b. gene expression file (rnaseq_tpm_20220624.csv)
+    c. protein expression file (proteomics_all_20221214.csv)
+    d. copy number variation (cnv_summary_20230303.csv)
+    e. mutation (mutations_summary_20230202.csv)
+2. Next run Mask_DRP.ipynb (Google colab)
+3. Run BKDRP_version2.ipynb 
+4. Run interpretability.ipynb
